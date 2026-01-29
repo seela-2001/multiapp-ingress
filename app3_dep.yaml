@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: app-3
+  name: app-3
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: app-3
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: app-3
+    spec:
+      containers:
+      - image: gcr.io/google-samples/hello-app:2.0
+        name: hello-app
+        resources: {}
+status: {}
